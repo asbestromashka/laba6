@@ -1,0 +1,6 @@
+out/
+Zaitsev/
+*.class
+.idea/
+*.iml
+.vscode/
